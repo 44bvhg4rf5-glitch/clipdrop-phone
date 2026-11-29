@@ -1,0 +1,41 @@
+{
+  "name": "Humboldt Seed Company (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "ReplayRoom",
+  "_scout": "Proposed by the scout on 2026-11-29. Alpha 72, $3/1K, $1000 left, ~? days. Join first: https://clippingalpha.com/go/12544383?via=mcp",
+  "_rules": [
+    "Keep captions short, on topic, pushing the full documentary",
+    "Submit all clips through Content Rewards",
+    "Page name and username must include \"Humboldt\"",
+    "At least 40% of the audience in US, UK, CA, AU and DE",
+    "No mixed or unrelated pages pages",
+    "Views count from US, UK, CA, AU and DE",
+    "Post in English",
+    "Pin a comment with the CTA on every post",
+    "Use only the brand's footage",
+    "No drugs or alcohol",
+    "No selling, prices, discount codes, delivery or buy language",
+    "No outside footage",
+    "Brand footage only"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [],
+  "mentions": [],
+  "endsOn": null,
+  "postingNotes": "Payout from 1000 views"
+}
