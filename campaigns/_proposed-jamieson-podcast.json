@@ -3,8 +3,14 @@
   "type": "creator",
   "enabled": false,
   "account": "Off Mic",
-  "_scout": "Proposed by the scout on 2026-11-30. Alpha 73, $2/1K, $1000 left, ~? days. Join first: https://clippingalpha.com/go/12544420?via=mcp",
-  "_rules": [],
+  "_scout": "Proposed by the scout on 2026-12-02. Alpha 78, $2/1K, $896 left, ~15 days. Join first: https://clippingalpha.com/go/12544420?via=mcp",
+  "_rules": [
+    "Clip from the creator's channels",
+    "Post on TikTok and Instagram",
+    "The creator's channels",
+    "TikTok",
+    "Instagram"
+  ],
   "sources": [],
   "platforms": [
     "instagram",
@@ -21,6 +27,6 @@
   "captionLines": [],
   "hashtags": [],
   "mentions": [],
-  "endsOn": null,
+  "endsOn": "2026-12-17",
   "postingNotes": "Payout from 1000 views"
 }

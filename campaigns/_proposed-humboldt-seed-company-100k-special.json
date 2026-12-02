@@ -3,7 +3,7 @@
   "type": "creator",
   "enabled": false,
   "account": "ReplayRoom",
-  "_scout": "Proposed by the scout on 2026-11-30. Alpha 77, $3/1K, $978 left, ~90 days. Join first: https://clippingalpha.com/go/12544383?via=mcp",
+  "_scout": "Proposed by the scout on 2026-12-02. Alpha 85, $3/1K, $971 left, ~? days. Join first: https://clippingalpha.com/go/12544383?via=mcp",
   "_rules": [
     "Keep captions short, on topic, pushing the full documentary",
     "Submit all clips through Content Rewards",
@@ -36,6 +36,6 @@
   "captionLines": [],
   "hashtags": [],
   "mentions": [],
-  "endsOn": "2027-02-28",
+  "endsOn": null,
   "postingNotes": "Payout from 1000 views"
 }
