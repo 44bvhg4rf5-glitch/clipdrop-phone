@@ -1,0 +1,37 @@
+{
+  "name": "imamofthepeople (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "Off Mic",
+  "_scout": "Proposed by the scout on 2026-12-04. Alpha 66, $1.5/1K, $1000 left, ~? days. Join first: https://clippingalpha.com/go/12544616?via=mcp",
+  "_rules": [
+    "Keep clips 30 to 90 seconds",
+    "Clip from the creator's channels",
+    "Get approval before you post",
+    "No misleading claims",
+    "Add captions to every clip",
+    "30 to 90 seconds",
+    "Captions on",
+    "Misleading claims",
+    "The creator's channels"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [],
+  "mentions": [],
+  "endsOn": null,
+  "postingNotes": "Payout from 667 views"
+}
