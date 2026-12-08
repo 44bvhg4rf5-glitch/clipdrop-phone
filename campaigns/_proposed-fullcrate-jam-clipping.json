@@ -1,0 +1,46 @@
+{
+  "name": "FullCrate Jam (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "ReplayRoom",
+  "_scout": "Proposed by the scout on 2026-12-08. Alpha 86, $2/1K, $2237 left, ~7 days. Join first: https://clippingalpha.com/go/9176934?via=mcp",
+  "_rules": [
+    "Tag @FullCrate on Instagram",
+    "Tag @FullCrateMusic on TikTok",
+    "Add #FullCrate, #NewHomeSameHeart and #FullCrateJam to the caption",
+    "Caption must match the clip, natural, nothing that reads like an ad",
+    "Keep clips over 10 seconds",
+    "Use the words \"New Home Same Heart\"",
+    "At least 40% of the audience in US",
+    "Views count from US",
+    "Post in English",
+    "Likes and comments must stay on",
+    "No collab posts",
+    "No paid boosts or ads"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [
+    "#FullCrate",
+    "#NewHomeSameHeart",
+    "#FullCrateJam"
+  ],
+  "mentions": [
+    "@FullCrate",
+    "@FullCrateMusic"
+  ],
+  "endsOn": "2026-12-15",
+  "postingNotes": "Payout from 1500 views"
+}
