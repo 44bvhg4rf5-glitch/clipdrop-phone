@@ -1,0 +1,40 @@
+{
+  "name": "Marathon (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "Gaming",
+  "_scout": "Proposed by the scout on 2026-12-09. Alpha 79, $2/1K, $3405 left, ~? days. Join first: https://clippingalpha.com/go/12544647?via=mcp",
+  "_rules": [
+    "Add #BungiePartner to the caption",
+    "Add #BungiePartner to every post",
+    "Use only the brand's footage",
+    "Add captions to every clip",
+    "Post on TikTok, Instagram and YouTube",
+    "Made for creators in gaming, sports and memes",
+    "Captions on",
+    "#BungiePartner in the caption",
+    "#BungiePartner on every post",
+    "Brand footage only"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [
+    "#BungiePartner"
+  ],
+  "mentions": [],
+  "endsOn": null,
+  "postingNotes": "Add #BungiePartner to every post · Payout from 500 views"
+}
