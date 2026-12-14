@@ -3,19 +3,19 @@
   "type": "creator",
   "enabled": false,
   "account": "Gaming",
-  "_scout": "Proposed by the scout on 2026-12-13. Alpha 96, $1.8/1K, $3170 left, ~24 days. Join first: https://clippingalpha.com/go/12544560?via=mcp",
+  "_scout": "Proposed by the scout on 2026-12-14. Alpha 93, $1.8/1K, $2592 left, ~11 days. Join first: https://clippingalpha.com/go/12544560?via=mcp",
   "_rules": [
     "Add #BungiePartner and #marathongame to the caption",
-    "On-screen captions must be clear, readable and relevant to the footage",
-    "Disclosure cannot be removed or edited once the post is live",
     "Add #BungiePartner to every post",
-    "Only post assets already released in the Live Content Library",
-    "Post before 15 Dec",
+    "Check the Live Content Library daily for new assets",
+    "Post before 16 Dec",
     "At least 30% of the audience in US",
     "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
     "Accounts need 2,500 followers",
     "Views count from US",
+    "Never post an asset before it appears in the Live Content Library",
     "Use only the brand's footage",
+    "No violence",
     "No nudity or sexual content"
   ],
   "sources": [],
@@ -38,6 +38,6 @@
     "#marathongame"
   ],
   "mentions": [],
-  "endsOn": "2027-01-06",
+  "endsOn": "2026-12-25",
   "postingNotes": "Add #BungiePartner to every post · Payout from 1000 views"
 }
