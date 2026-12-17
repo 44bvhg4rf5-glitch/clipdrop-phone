@@ -1,0 +1,41 @@
+{
+  "name": "Clip Farm (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "ReplayRoom",
+  "_scout": "Proposed by the scout on 2026-12-17. Alpha 87, $1.5/1K, $6509 left, ~14 days. Join first: https://clippingalpha.com/go/12545089?via=mcp",
+  "_rules": [
+    "Write your own caption relevant to the clip, short and clear",
+    "Write \"Scrambled, Dec 15, and Netflix\" in the caption",
+    "Big simple on-screen text required (most watch on mute)",
+    "Hook in the first 2 seconds",
+    "Never post the same hook twice",
+    "Use the words \"Scrambled\", \"Dec 15\" and \"Netflix\"",
+    "At least 40% of the audience in US and CA",
+    "Audience proof: Submit video demographics",
+    "Any page size can join",
+    "Views count from US and CA",
+    "Post in English",
+    "Use only the brand's footage",
+    "Brand footage only"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [],
+  "mentions": [],
+  "endsOn": "2026-12-31",
+  "postingNotes": "Payout from 1333 views"
+}
