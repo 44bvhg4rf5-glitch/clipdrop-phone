@@ -3,7 +3,7 @@
   "type": "creator",
   "enabled": false,
   "account": "Gaming",
-  "_scout": "Proposed by the scout on 2026-12-17. Alpha 61, $1.5/1K, $1734 left, ~52 days. Join first: https://clippingalpha.com/go/12543835?via=mcp",
+  "_scout": "Proposed by the scout on 2026-12-18. Alpha 62, $1.5/1K, $1598 left, ~27 days. Join first: https://clippingalpha.com/go/12543835?via=mcp",
   "_rules": [
     "Add #gamedev, #nilo and #ai to the caption",
     "Pin the comment \"a comment mentioning Nilo\"",
@@ -40,6 +40,6 @@
     "#ai"
   ],
   "mentions": [],
-  "endsOn": "2027-02-07",
+  "endsOn": "2027-01-14",
   "postingNotes": "Payout from 1000 views"
 }
