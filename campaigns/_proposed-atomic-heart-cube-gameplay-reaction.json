@@ -1,0 +1,40 @@
+{
+  "name": "Atomic Heart (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "Gaming",
+  "_scout": "Proposed by the scout on 2026-12-19. Alpha 69, $1.5/1K, $11981 left, ~? days. Join first: https://clippingalpha.com/go/12545200?via=mcp",
+  "_rules": [
+    "Caption must be in English only",
+    "Gamer-style caption, no tags, no ad words",
+    "No split-screen content",
+    "Open a Whop or Discord ticket for approval when stats load",
+    "Minimum payout is $2.25",
+    "Post before 31 Dec",
+    "At least 40% of the audience in US, UK, CA and AU",
+    "Views count from US, UK, CA and AU",
+    "Post in English",
+    "Use only the brand's footage",
+    "No politics or religion",
+    "No violence"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [],
+  "mentions": [],
+  "endsOn": null,
+  "postingNotes": "Payout from 1500 views"
+}
