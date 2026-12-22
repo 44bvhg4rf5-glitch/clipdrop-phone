@@ -1,64 +1,16 @@
 {
-  "at": "2026-12-21T13:31:20.781Z",
-  "total": 524,
-  "checked": 53,
+  "at": "2026-12-22T12:59:49.464Z",
+  "total": 515,
+  "checked": 50,
   "picks": [
-    {
-      "ref": "clip-influence/mini-christmas",
-      "title": "My Mini Christmas Clipping",
-      "brand": "Clip Influence",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 17699,
-      "alpha": 92,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 26,
-      "minViews": 1000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 97,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
-      ],
-      "reject": [],
-      "tags": [
-        "@mymini",
-        "#myminichristmas",
-        "#mymini"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @mymini in the caption",
-        "Add #myminichristmas and #mymini to the caption",
-        "No typos, spelling errors, or incorrect grammar",
-        "At least 30% of the audience in US",
-        "New pages can join",
-        "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
-        "Accounts need 10,000 followers",
-        "Views count from US",
-        "Post a high volume of clips across the campaigns",
-        "No violence",
-        "No nudity or sexual content",
-        "No competitor brands"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545081?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/clip-influence/mini-christmas?via=mcp"
-    },
     {
       "ref": "milkneck/lighthouse-app-clipping",
       "title": "Lighthouse App",
       "brand": "Milkneck",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 9974,
-      "alpha": 65,
+      "budgetLeft": 9967,
+      "alpha": 67,
       "tier": "solid",
       "platforms": [
         "instagram",
@@ -70,7 +22,7 @@
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 70,
+      "score": 72,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
@@ -87,25 +39,67 @@
       "pageUrl": "https://clippingalpha.com/campaigns/milkneck/lighthouse-app-clipping?via=mcp"
     },
     {
-      "ref": "atomic-heart/cube-gameplay-reaction",
-      "title": "Atomic Heart: The CUBE, Gameplay Reaction",
-      "brand": "Atomic Heart",
+      "ref": "roll-a-dice/clipping",
+      "title": "Roll a Dice (Roblox)",
+      "brand": "Roll a Dice",
       "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 10114,
-      "alpha": 79,
+      "rate": 1,
+      "budgetLeft": 1135,
+      "alpha": 78,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": 13,
+      "days": 7,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Gaming",
+      "score": 83,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Shorts description and comment URLs are not clickable on YouTube",
+        "Test the bio link is clickable before posting",
+        "At least half the video must be real Roll a Dice gameplay",
+        "No bought views or bots",
+        "No misleading claims",
+        "End with the call to action",
+        "Pay stops at $150 a clip",
+        "Post on TikTok, YouTube and Instagram",
+        "Time the words to the throw",
+        "Do not invent codes, rewards, giveaways, features or results"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545248?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/roll-a-dice/clipping?via=mcp"
+    },
+    {
+      "ref": "atomic-heart/cube-gameplay-reaction",
+      "title": "Atomic Heart: The CUBE, Gameplay Reaction",
+      "brand": "Atomic Heart",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 8617,
+      "alpha": 87,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 6,
       "minViews": 1500,
       "footage": "after-join",
       "sources": [],
       "account": "Gaming",
-      "score": 84,
+      "score": 82,
       "why": [
         "footage shown after joining",
         "pays from 1,500 views"
@@ -131,67 +125,25 @@
       "pageUrl": "https://clippingalpha.com/campaigns/atomic-heart/cube-gameplay-reaction?via=mcp"
     },
     {
-      "ref": "roll-a-dice/clipping",
-      "title": "Roll a Dice (Roblox)",
-      "brand": "Roll a Dice",
-      "board": "Content Rewards",
-      "rate": 1,
-      "budgetLeft": 1326,
-      "alpha": 75,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 13,
-      "minViews": 1000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Gaming",
-      "score": 80,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
-      ],
-      "reject": [],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Shorts description and comment URLs are not clickable on YouTube",
-        "Test the bio link is clickable before posting",
-        "At least half the video must be real Roll a Dice gameplay",
-        "No bought views or bots",
-        "No misleading claims",
-        "End with the call to action",
-        "Pay stops at $150 a clip",
-        "Post on TikTok, YouTube and Instagram",
-        "Time the words to the throw",
-        "Do not invent codes, rewards, giveaways, features or results"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545248?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/roll-a-dice/clipping?via=mcp"
-    },
-    {
       "ref": "pokemon/clipping",
       "title": "Pokemon Clipping!",
       "brand": "Pokemon",
       "board": "Content Rewards",
       "rate": 1.5,
-      "budgetLeft": 2747,
-      "alpha": 69,
+      "budgetLeft": 2601,
+      "alpha": 73,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": 40,
+      "days": 24,
       "minViews": 533,
       "footage": "after-join",
       "sources": [],
       "account": "Gaming",
-      "score": 74,
+      "score": 78,
       "why": [
         "footage shown after joining",
         "pays from 533 views"
@@ -223,62 +175,53 @@
   ],
   "rejected": [
     {
-      "ref": "plotsy/clipping",
-      "title": "Plotsy, The Life & Adventures of Santa Claus",
-      "brand": "Plotsy",
+      "ref": "cloud-girl-movie/clipping",
+      "title": "Cloud Girl Movie Clipping",
+      "brand": "Cloud Girl Movie",
       "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 8477,
-      "alpha": 95,
+      "rate": 3.5,
+      "budgetLeft": 19131,
+      "alpha": 98,
       "tier": "alpha",
       "platforms": [
         "instagram",
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
-      "days": 14,
-      "minViews": 1000,
+      "days": 16,
+      "minViews": 714,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 100,
+      "score": 98,
       "why": [
         "footage shown after joining",
-        "pays from 1,000 views"
+        "pays from 714 views"
       ],
       "reject": [
-        "requires #ad-style tag in captions"
+        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)"
       ],
       "tags": [
-        "@plotsy.tv",
-        "@Plotsy",
-        "#ad"
+        "#CloudGirl"
       ],
-      "disclosure": [
-        "Add #ad to every post"
-      ],
+      "disclosure": [],
       "rules": [
-        "Tag @plotsy.tv on TikTok and Instagram",
-        "Tag @Plotsy-TV on YouTube",
-        "Up to 3 extra hashtags allowed, must relate to the content",
-        "Write your own caption, do not copy other clippers",
-        "Write \"The Life & Adventures of Santa Claus\" in the caption",
-        "Write \"Premieres December 15. Only on Plotsy.\" in the caption",
-        "Add #ad to every post",
-        "Keep clips 15 to 45 seconds",
+        "Add #CloudGirl to the caption",
+        "For the Guess Who format, end the caption asking viewers to comment their guess",
+        "Keep clips over 10 seconds",
+        "Join the Eclipse Whop community before you start clipping",
+        "Submit the post link on Content Rewards (Whop) right away",
+        "Minimum payout per clip is $2.50",
+        "At least 40% of the audience in US",
         "Any page size can join",
+        "Views count from US",
         "Post in English",
-        "Same video may not be posted more than 5 times",
-        "Use only the brand's footage",
-        "15 to 45 seconds",
-        "Vertical 9:16",
-        "Brand footage only",
-        "TikTok",
-        "Instagram",
-        "YouTube"
+        "Never spam the same video across many pages or repost others' edits",
+        "Keep posts up 30 days with likes visible",
+        "#CloudGirl in the caption",
+        "Brand footage only"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12545033?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/plotsy/clipping?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12544751?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/cloud-girl-movie/clipping?via=mcp"
     },
     {
       "ref": "call-of-duty/mw4-dmz-action-extraction",
@@ -286,19 +229,19 @@
       "brand": "Call of Duty",
       "board": "Content Rewards",
       "rate": 2,
-      "budgetLeft": 13483,
+      "budgetLeft": 11717,
       "alpha": 95,
       "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok"
       ],
-      "days": 9,
+      "days": 6,
       "minViews": 1000,
       "footage": "after-join",
       "sources": [],
       "account": "Gaming",
-      "score": 95,
+      "score": 85,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
@@ -333,40 +276,90 @@
       "pageUrl": "https://clippingalpha.com/campaigns/call-of-duty/mw4-dmz-action-extraction?via=mcp"
     },
     {
-      "ref": "sypherpk/clipping",
-      "title": "SypherPK $7,500 Clipping Campaign",
-      "brand": "SypherPK",
+      "ref": "clixmas/buffalo-wild-wings",
+      "title": "$5,000 Clixmas x Buffalo Wild Wings Campaign",
+      "brand": "Clixmas",
       "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 411,
-      "alpha": 74,
+      "rate": 1.25,
+      "budgetLeft": 2649,
+      "alpha": 77,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": null,
-      "minViews": 10000,
+      "days": 4,
+      "minViews": 5000,
       "footage": "after-join",
       "sources": [],
       "account": "Gaming",
-      "score": 74,
+      "score": 67,
       "why": [
         "footage shown after joining"
       ],
       "reject": [
-        "pays only from 10,000 views (ours get ~700-1,100)"
+        "pays only from 5,000 views (ours get ~700-1,100)"
       ],
       "tags": [],
       "disclosure": [],
       "rules": [
         "Clip from the creator's channels",
-        "Made for creators in Streamer and Personal Brand",
         "The creator's channels"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12543897?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/sypherpk/clipping?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12544877?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/clixmas/buffalo-wild-wings?via=mcp"
+    },
+    {
+      "ref": "howard-lutnick/clipping",
+      "title": "Howard Lutnick Clipping",
+      "brand": "Howard Lutnick",
+      "board": "Content Rewards",
+      "rate": 1.35,
+      "budgetLeft": 6934,
+      "alpha": 80,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": null,
+      "minViews": 2000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Off Mic",
+      "score": 85,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,000 views"
+      ],
+      "reject": [
+        "pays only from 2,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [
+        "Turn on the paid partnership label"
+      ],
+      "rules": [
+        "Never use the All-In video title or similar framing in hook or caption",
+        "Write \"Howard Lutnick | US Commerce Secretary\" in the caption",
+        "Turn on the paid partnership label",
+        "Keep clips 30 to 90 seconds",
+        "Hook text on screen within the first second",
+        "2,000 views before payout",
+        "Views count from CA and US",
+        "Post in English",
+        "Use only the brand's footage",
+        "No medical or financial claims",
+        "No politics or religion",
+        "No bought views or bots",
+        "Brand footage only",
+        "CA",
+        "US"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545265?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/howard-lutnick/clipping?via=mcp"
     },
     {
       "ref": "boxabl-app/clipping",
@@ -374,7 +367,7 @@
       "brand": "Boxabl",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 89984,
+      "budgetLeft": 90259,
       "alpha": 99,
       "tier": "alpha",
       "platforms": [
@@ -428,19 +421,77 @@
       "pageUrl": "https://clippingalpha.com/campaigns/boxabl-app/clipping?via=mcp"
     },
     {
+      "ref": "plotsy/clipping",
+      "title": "Plotsy, The Life & Adventures of Santa Claus",
+      "brand": "Plotsy",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 6658,
+      "alpha": 95,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 4,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 90,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "requires #ad-style tag in captions"
+      ],
+      "tags": [
+        "@plotsy.tv",
+        "@Plotsy",
+        "#ad"
+      ],
+      "disclosure": [
+        "Add #ad to every post"
+      ],
+      "rules": [
+        "Tag @plotsy.tv on TikTok and Instagram",
+        "Tag @Plotsy-TV on YouTube",
+        "Up to 3 extra hashtags allowed, must relate to the content",
+        "Write your own caption, do not copy other clippers",
+        "Write \"The Life & Adventures of Santa Claus\" in the caption",
+        "Write \"Premieres December 15. Only on Plotsy.\" in the caption",
+        "Add #ad to every post",
+        "Keep clips 15 to 45 seconds",
+        "Any page size can join",
+        "Post in English",
+        "Same video may not be posted more than 5 times",
+        "Use only the brand's footage",
+        "15 to 45 seconds",
+        "Vertical 9:16",
+        "Brand footage only",
+        "TikTok",
+        "Instagram",
+        "YouTube"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545033?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/plotsy/clipping?via=mcp"
+    },
+    {
       "ref": "sad-baby/nook-nooks",
       "title": "Sad Baby X Nook Nooks Clipping",
       "brand": "Sad Baby",
       "board": "Content Rewards",
       "rate": 1.75,
-      "budgetLeft": 11701,
+      "budgetLeft": 11136,
       "alpha": 95,
       "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok"
       ],
-      "days": 15,
+      "days": 17,
       "minViews": 1000,
       "footage": "after-join",
       "sources": [],
@@ -451,69 +502,35 @@
         "pays from 1,000 views"
       ],
       "reject": [
-        "needs a dedicated page for this brand",
         "needs you to film your own footage (UGC)",
         "not film/TV (ReplayRoom is a film & TV page)"
       ],
       "tags": [
         "@starbox",
         "@starboxworld",
+        "@nooknooks_starbox",
+        "@sadbaby_starbox",
         "#nooknooks",
         "#sadbaby"
       ],
       "disclosure": [],
       "rules": [
         "Tag @starbox on TikTok",
-        "Tag @starboxworld on Instagram",
+        "Tag @starboxworld, @nooknooks_starbox and @sadbaby_starbox on Instagram",
         "Add #nooknooks and #sadbaby to the caption",
-        "Use lowercase, short, native captions with one bold line of on-screen text",
-        "Keep clips under 30 seconds",
-        "Post both toys in one clip, or alternate toys on consecutive clips",
-        "Dedicated page bio must tag official Starbox account and include a CTA",
+        "Keep captions lowercase, short and native",
+        "Caption must tag the required accounts and include a CTA",
+        "Put zurutoys.com in your bio",
+        "Keep clips under 15 seconds",
+        "Product must appear within the first 2 seconds",
+        "Credit original creators when using outside clips",
+        "Include Nook Nooks or Sad Baby variation in the username",
         "Audience must be women and girls, 6+",
         "At least 30% of the audience in US",
-        "New pages can join",
-        "No pages with gore, pornographic/OF content and violent content",
-        "Views count from US",
         "Your own footage"
       ],
       "joinUrl": "https://clippingalpha.com/go/12544480?via=mcp",
       "pageUrl": "https://clippingalpha.com/campaigns/sad-baby/nook-nooks?via=mcp"
-    },
-    {
-      "ref": "clixmas/buffalo-wild-wings",
-      "title": "$5,000 Clixmas x Buffalo Wild Wings Campaign",
-      "brand": "Clixmas",
-      "board": "Content Rewards",
-      "rate": 1.25,
-      "budgetLeft": 2628,
-      "alpha": 73,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 4,
-      "minViews": 5000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Gaming",
-      "score": 63,
-      "why": [
-        "footage shown after joining"
-      ],
-      "reject": [
-        "pays only from 5,000 views (ours get ~700-1,100)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Clip from the creator's channels",
-        "The creator's channels"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544877?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/clixmas/buffalo-wild-wings?via=mcp"
     },
     {
       "ref": "zuru-christmas-live/clipping",
@@ -521,44 +538,39 @@
       "brand": "ZURU Christmas Live",
       "board": "Content Rewards",
       "rate": 3,
-      "budgetLeft": 8876,
-      "alpha": 99,
+      "budgetLeft": 8605,
+      "alpha": 98,
       "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": 29,
+      "days": 28,
       "minViews": 1000,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 104,
+      "score": 103,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
       ],
       "reject": [
-        "needs a dedicated page for this brand",
-        "needs the brand as profile picture",
         "not film/TV (ReplayRoom is a film & TV page)"
       ],
       "tags": [
-        "@zurutoys",
-        "@slimemart",
-        "@fugglers",
         "#zurutoys"
       ],
       "disclosure": [],
       "rules": [
-        "Tag @zurutoys, @slimemart and @fugglers on TikTok",
         "Add #zurutoys to the caption",
+        "Tag the relevant ZURU range account and include the Walmart CTA in every post description",
         "No typos, spelling errors, or incorrect grammar in captions",
         "Put walmart.com/brand/zuru/20088456 in your bio",
-        "Dedicated page username must include ZURU or a range variation",
-        "Dedicated page bio must tag ZURU TikTok account with Walmart CTA",
-        "Use an official ZURU or range image as profile picture",
+        "Pick-a-box slideshow format: viewer picks a box, the toy is revealed in the next slideshow",
+        "Toy account may also post non-unboxing viral toy formats",
+        "Crop clips into a 1:1 black border with a caption on top",
         "At least 30% of the audience in US",
         "New pages can join",
         "A dedicated creator page is recommended",
@@ -571,62 +583,12 @@
       "pageUrl": "https://clippingalpha.com/campaigns/zuru-christmas-live/clipping?via=mcp"
     },
     {
-      "ref": "cloud-girl-movie/clipping",
-      "title": "Cloud Girl Movie Clipping",
-      "brand": "Cloud Girl Movie",
+      "ref": "clip-influence/mini-christmas",
+      "title": "My Mini Christmas Clipping",
+      "brand": "Clip Influence",
       "board": "Content Rewards",
-      "rate": 3.5,
-      "budgetLeft": 20490,
-      "alpha": 92,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok"
-      ],
-      "days": 19,
-      "minViews": 714,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 92,
-      "why": [
-        "footage shown after joining",
-        "pays from 714 views"
-      ],
-      "reject": [
-        "needs 50%+ US audience (a UK account rarely clears it)"
-      ],
-      "tags": [
-        "#CloudGirl",
-        "@vivakidsfilms"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Add #CloudGirl to the caption",
-        "Guess-who format caption must end with 'Drop your guess in the comments'",
-        "Optional: tag @vivakidsfilms for studio support",
-        "Keep clips over 10 seconds",
-        "Join the Eclipse Whop community before you start clipping",
-        "At least 70% of the audience in US",
-        "Any page size can join",
-        "Views count from US",
-        "Post in English",
-        "Likes must stay visible on posts",
-        "Use only the brand's footage",
-        "Keep it family friendly",
-        "#CloudGirl in the caption",
-        "Brand footage only"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544751?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/cloud-girl-movie/clipping?via=mcp"
-    },
-    {
-      "ref": "minnee-tiny-doll/clipping",
-      "title": "MINNEE Tiny Doll Clipping",
-      "brand": "MINNEE Tiny Doll",
-      "board": "Content Rewards",
-      "rate": 2.5,
-      "budgetLeft": 13797,
+      "rate": 2,
+      "budgetLeft": 17052,
       "alpha": 92,
       "tier": "alpha",
       "platforms": [
@@ -634,7 +596,7 @@
         "tiktok",
         "youtube"
       ],
-      "days": 48,
+      "days": 20,
       "minViews": 1000,
       "footage": "after-join",
       "sources": [],
@@ -645,7 +607,59 @@
         "pays from 1,000 views"
       ],
       "reject": [
-        "needs you to film your own footage (UGC)",
+        "needs a dedicated page for this brand"
+      ],
+      "tags": [
+        "@mymini",
+        "#myminichristmas",
+        "#mymini",
+        "#minibrands",
+        "#toys",
+        "#doll"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @mymini on TikTok and Instagram",
+        "Add #myminichristmas and #mymini on TikTok and Instagram",
+        "Recommended hashtags: #minibrands #toys #doll",
+        "Never use or mention 'miniverse' in posts",
+        "Dedicated page username must include a variation of My Mini",
+        "Dedicated page bio must tag @mymini and point to official pages",
+        "At least 30% of the audience in US",
+        "New pages can join",
+        "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
+        "Accounts need 10,000 followers",
+        "Views count from US",
+        "No violence"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545081?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/clip-influence/mini-christmas?via=mcp"
+    },
+    {
+      "ref": "minnee-tiny-doll/clipping",
+      "title": "MINNEE Tiny Doll Clipping",
+      "brand": "MINNEE Tiny Doll",
+      "board": "Content Rewards",
+      "rate": 2.5,
+      "budgetLeft": 13118,
+      "alpha": 94,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 31,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 99,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
         "not film/TV (ReplayRoom is a film & TV page)"
       ],
       "tags": [
@@ -658,28 +672,166 @@
       "rules": [
         "Tag @minnee_starbox on TikTok and Instagram",
         "Add #minnee to the caption",
-        "Credit UGC creators by tagging them in the post",
-        "No typos, spelling errors or incorrect grammar",
+        "No typos, spelling errors, or incorrect grammar in captions or on-screen text",
+        "Dedicated doll page bio must be doll-focused and point to MINNEE pages",
         "Turn on the paid partnership label",
-        "Get admin permission to use a theme page under 10,000 followers",
-        "Use the platform's AI-content label on AI-made assets",
-        "Dedicated pages need a doll-themed username",
+        "List the full Minnee Doll set by name in listing formats",
+        "Post AI-generated MINNEE drama videos in parts",
+        "Mention Minnee doll names in some clip formats",
         "At least 30% of the audience in US",
         "New pages can join",
-        "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
+        "No pages with gore, pornographic/OF content and violent content",
         "Accounts need 10,000 followers"
       ],
       "joinUrl": "https://clippingalpha.com/go/12545003?via=mcp",
       "pageUrl": "https://clippingalpha.com/campaigns/minnee-tiny-doll/clipping?via=mcp"
     },
     {
-      "ref": "howard-lutnick/clipping",
-      "title": "Howard Lutnick Clipping",
-      "brand": "Howard Lutnick",
+      "ref": "sypherpk/clipping",
+      "title": "SypherPK $7,500 Clipping Campaign",
+      "brand": "SypherPK",
       "board": "Content Rewards",
-      "rate": 1.35,
-      "budgetLeft": 6945,
-      "alpha": 79,
+      "rate": 2,
+      "budgetLeft": 410,
+      "alpha": 72,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": null,
+      "minViews": 10000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Gaming",
+      "score": 72,
+      "why": [
+        "footage shown after joining"
+      ],
+      "reject": [
+        "pays only from 10,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Clip from the creator's channels",
+        "Made for creators in Streamer and Personal Brand",
+        "The creator's channels"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12543897?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/sypherpk/clipping?via=mcp"
+    },
+    {
+      "ref": "sonic-4-trailer/clipping",
+      "title": "Sonic 4 Trailer Clipping",
+      "brand": "Sonic 4 Trailer",
+      "board": "Content Rewards",
+      "rate": 1,
+      "budgetLeft": 1187,
+      "alpha": 75,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "days": 5,
+      "minViews": 3000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 65,
+      "why": [
+        "footage shown after joining",
+        "pays from 3,000 views"
+      ],
+      "reject": [
+        "pays only from 3,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [
+        "#sonic4",
+        "#newmovie",
+        "#trailer"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Add #sonic4, #newmovie and #trailer on TikTok and Instagram",
+        "Keep clips over 10 seconds",
+        "Never crop, stretch, zoom or reframe any video",
+        "Max clipper payout is 30% of budget",
+        "3,000 views before payout",
+        "Any page size can join",
+        "Post in English",
+        "Each clip posted once per platform",
+        "No story boost or paid boost",
+        "No collab posts",
+        "Use only the brand's footage",
+        "No nudity or sexual content",
+        "Brand footage only"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545275?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/sonic-4-trailer/clipping?via=mcp"
+    },
+    {
+      "ref": "dune-awakening/clipping",
+      "title": "Dune Awakening Wave 2",
+      "brand": "Dune Awakening",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 20538,
+      "alpha": 90,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 44,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 95,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "needs 50%+ US audience (a UK account rarely clears it)"
+      ],
+      "tags": [
+        "@duneawakening",
+        "@Funcom",
+        "#DuneAwakening",
+        "#BloodAndIce",
+        "#DunePartThree"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @duneawakening on TikTok and Instagram",
+        "Tag @Funcom on YouTube",
+        "Add #DuneAwakening, #BloodAndIce and #DunePartThree to the caption",
+        "No links in the clip or caption",
+        "Start the clip on a strong game moment",
+        "Never put the offer in the first seconds",
+        "Film footage under 30%, official trailers only",
+        "Post before 31 Dec",
+        "At least 50% of the audience in US, UK, CA and AU",
+        "1,000 views before payout",
+        "Views count from US, UK, CA and AU",
+        "Post in English"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544937?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/dune-awakening/clipping?via=mcp"
+    },
+    {
+      "ref": "office-chaos/clipping",
+      "title": "Office Chaos Clipping",
+      "brand": "Office Chaos",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 2000,
+      "alpha": 89,
       "tier": "alpha",
       "platforms": [
         "instagram",
@@ -690,38 +842,91 @@
       "minViews": 2000,
       "footage": "after-join",
       "sources": [],
-      "account": "Off Mic",
-      "score": 84,
+      "account": "ReplayRoom",
+      "score": 94,
       "why": [
         "footage shown after joining",
         "pays from 2,000 views"
       ],
       "reject": [
-        "pays only from 2,000 views (ours get ~700-1,100)"
+        "pays only from 2,000 views (ours get ~700-1,100)",
+        "not film/TV (ReplayRoom is a film & TV page)"
       ],
-      "tags": [],
-      "disclosure": [
-        "Turn on the paid partnership label"
+      "tags": [
+        "#indiegame",
+        "#coop",
+        "#indiegames"
       ],
+      "disclosure": [],
       "rules": [
-        "Never use the All-In video title or similar framing in hook or caption",
-        "Write \"Howard Lutnick | US Commerce Secretary\" in the caption",
-        "Turn on the paid partnership label",
-        "Keep clips 30 to 90 seconds",
-        "Hook text on screen within the first second",
+        "Add #indiegame, #coop and #indiegames to the caption",
+        "Caption in English, own words, like telling a friend, matched to the clip",
+        "Keep clips 8 to 10 seconds",
+        "First frame must show chaos: fire, fight, chicken, someone flying",
+        "Use 5 or 6 cuts, no shot over 1.8 seconds",
+        "One idea per video",
+        "At least 40% of the audience in US, CA, UK and AU",
+        "Audience proof: Instagram Reels: screen record insights and upload to Google Form",
         "2,000 views before payout",
-        "Views count from CA and US",
+        "New pages can join",
+        "Views count from US, CA, UK and AU",
         "Post in English",
-        "Use only the brand's footage",
-        "No medical or financial claims",
-        "No politics or religion",
-        "No bought views or bots",
-        "Brand footage only",
+        "AU",
         "CA",
+        "UK",
         "US"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12545265?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/howard-lutnick/clipping?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12545038?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/office-chaos/clipping?via=mcp"
+    },
+    {
+      "ref": "ai-language-learn/clipping",
+      "title": "AI Language Learn Clipping [Viral Slideshows]",
+      "brand": "AI Language Learn",
+      "board": "Content Rewards",
+      "rate": 1.6,
+      "budgetLeft": 996,
+      "alpha": 72,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": null,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 77,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "needs a dedicated page for this brand",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [
+        "@slova_russian"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @slova_russian in the caption",
+        "Pin the comment \"A comment mentioning Slova and slova.be\"",
+        "TikTok bio must carry the tracked link https://go.slova.be/clips-tiktok on TikTok",
+        "Instagram bio must carry the tracked link https://go.slova.be/clips-instagram on Instagram",
+        "Mention Slova by name on screen, in voiceover or caption",
+        "Show the Slova app: screen recording or screenshot on a slide",
+        "Use a CTA card as final slide or last 2 seconds of video",
+        "At least 30% of the audience in US, CA, UK and AU",
+        "New pages can join",
+        "Views count from US, CA, UK and AU",
+        "Post in English",
+        "Post from a dedicated page"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545266?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/ai-language-learn/clipping?via=mcp"
     },
     {
       "ref": "sega/clipping",
@@ -729,7 +934,7 @@
       "brand": "SEGA",
       "board": "Content Rewards",
       "rate": 2,
-      "budgetLeft": 16203,
+      "budgetLeft": 15965,
       "alpha": 85,
       "tier": "alpha",
       "platforms": [
@@ -782,182 +987,18 @@
       "pageUrl": "https://clippingalpha.com/campaigns/sega/clipping?via=mcp"
     },
     {
-      "ref": "office-chaos/clipping",
-      "title": "Office Chaos Clipping",
-      "brand": "Office Chaos",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 2000,
-      "alpha": 88,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
-      "minViews": 2000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 93,
-      "why": [
-        "footage shown after joining",
-        "pays from 2,000 views"
-      ],
-      "reject": [
-        "pays only from 2,000 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "#indiegame",
-        "#coop",
-        "#indiegames"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Add #indiegame, #coop and #indiegames to the caption",
-        "Caption in English, own words, like telling a friend, matched to the clip",
-        "Keep clips 8 to 10 seconds",
-        "First frame must show chaos: fire, fight, chicken, someone flying",
-        "Use 5 or 6 cuts, no shot over 1.8 seconds",
-        "One idea per video",
-        "At least 40% of the audience in US, CA, UK and AU",
-        "Audience proof: Instagram Reels: screen record insights and upload to Google Form",
-        "2,000 views before payout",
-        "New pages can join",
-        "Views count from US, CA, UK and AU",
-        "Post in English",
-        "AU",
-        "CA",
-        "UK",
-        "US"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545038?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/office-chaos/clipping?via=mcp"
-    },
-    {
-      "ref": "sega/stranger-than-heaven-prologue-demo",
-      "title": "SEGA, STRANGER THAN HEAVEN Prologue Demo Clipping",
-      "brand": "SEGA",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 19870,
-      "alpha": 78,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
-      "minViews": 1000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Off Mic",
-      "score": 83,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
-      ],
-      "reject": [
-        "requires #ad-style tag in captions"
-      ],
-      "tags": [
-        "@sth_game",
-        "@SEGA_West",
-        "#Ad",
-        "#ad"
-      ],
-      "disclosure": [
-        "Add #ad to every post"
-      ],
-      "rules": [
-        "Tag @sth_game on TikTok and Instagram",
-        "Tag @SEGA_West on YouTube",
-        "Up to 3 game-related hashtags allowed after #Ad",
-        "Add #ad to every post",
-        "Add on-screen text: a provided line or same meaning",
-        "Agree to make your post FTC compliant",
-        "Audience in US",
-        "Any page size can join",
-        "Views count from US",
-        "Post in English",
-        "Use only the brand's footage",
-        "No drugs or alcohol",
-        "TikTok",
-        "Instagram",
-        "YouTube",
-        "US"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545219?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/sega/stranger-than-heaven-prologue-demo?via=mcp"
-    },
-    {
-      "ref": "dune-awakening/clipping",
-      "title": "Dune Awakening Wave 2",
-      "brand": "Dune Awakening",
-      "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 20998,
-      "alpha": 78,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 57,
-      "minViews": 1000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 83,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
-      ],
-      "reject": [
-        "needs 50%+ US audience (a UK account rarely clears it)"
-      ],
-      "tags": [
-        "@duneawakening",
-        "@Funcom",
-        "#DuneAwakening",
-        "#BloodAndIce",
-        "#DunePartThree"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @duneawakening on TikTok and Instagram",
-        "Tag @Funcom on YouTube",
-        "Add #DuneAwakening, #BloodAndIce and #DunePartThree to the caption",
-        "No links in the clip or caption",
-        "Start the clip on a strong game moment",
-        "Never put the offer in the first seconds",
-        "Film footage under 30%, official trailers only",
-        "Post before 31 Dec",
-        "At least 50% of the audience in US, UK, CA and AU",
-        "1,000 views before payout",
-        "Views count from US, UK, CA and AU",
-        "Post in English"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544937?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/dune-awakening/clipping?via=mcp"
-    },
-    {
       "ref": "dj-tunez/in-tunez-we-trust",
       "title": "DJ Tunez, in Tunez We Trust Clipping",
       "brand": "DJ Tunez",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 1074,
+      "budgetLeft": 1059,
       "alpha": 79,
       "tier": "solid",
       "platforms": [
         "instagram"
       ],
-      "days": 18,
+      "days": 40,
       "minViews": 2000,
       "footage": "after-join",
       "sources": [],
@@ -996,131 +1037,56 @@
       "pageUrl": "https://clippingalpha.com/campaigns/dj-tunez/in-tunez-we-trust?via=mcp"
     },
     {
-      "ref": "catchback/clipping",
-      "title": "CATCHBACK (CLIPPING)",
-      "brand": "Catchback",
-      "board": "Clipster",
-      "rate": 2,
-      "budgetLeft": 1191,
-      "alpha": 75,
+      "ref": "dayone-performance-gmbh/alvaro-gellings-founder-journey",
+      "title": "Alvaro Gellings, Founder Journey Clips",
+      "brand": "DayOne Performance GmbH",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 3000,
+      "alpha": 72,
       "tier": "solid",
       "platforms": [
-        "instagram"
-      ],
-      "days": null,
-      "minViews": 1000,
-      "footage": "downloadable",
-      "sources": [
-        "https://drive.google.com/file/d/1ITiPTC722XVCYVJHlHel3iNjXoc2h72n/view",
-        "https://drive.google.com/file/d/1hTnXQsYuP2AzhiesFCGIeEpfWeGcH14N/view",
-        "https://drive.google.com/file/d/1ibmbrzPS589tf7JHX6fbafC2Ofy_8yRa/view",
-        "https://drive.google.com/file/d/1OWW2vfbb9ZfnWCJ3xaaPR776JZTPE2Yh/view",
-        "https://drive.google.com/file/d/1lsRVU3ZYgZHpITHnaK7aIxfVIV5FwF3r/view",
-        "https://drive.google.com/file/d/1F2WeJKJGswh2T6qS8XBV7bVIiMJTA4vz/view",
-        "https://drive.google.com/file/d/1i_dyoAVFW_xWYoyaiY4auSeCgTSiD9eA/view",
-        "https://drive.google.com/file/d/1pXP0OcHKILxbjTwlt-QDADGTjVJV6YAX/view",
-        "https://drive.google.com/drive/folders/1AtQegNSMtrcPjrWVHL87ur1J5QAty6VG"
-      ],
-      "account": "ReplayRoom",
-      "score": 95,
-      "why": [
-        "footage on drive",
-        "pays from 1,000 views"
-      ],
-      "reject": [
-        "requires #ad-style tag in captions",
-        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)",
-        "only instagram platforms",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "#AD",
-        "#SPONSORED"
-      ],
-      "disclosure": [
-        "Add #AD or #SPONSORED to every post"
-      ],
-      "rules": [
-        "Add #AD or #SPONSORED to every post",
-        "Keep clips over 8 seconds",
-        "Earnings capped at 900 USD per creator",
-        "Accounts need 1,000 followers",
-        "Max 35 posts per account",
-        "Max 5 posts per account per day",
-        "Use only the brand's footage",
-        "No outside footage",
-        "No reposts of other clips",
-        "Add captions to every clip",
-        "Over 8 seconds",
-        "Captions on",
-        "#AD or #SPONSORED on every post",
-        "Outside footage",
-        "Reposts of other clips",
-        "Brand footage only",
-        "1,000 followers or more"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545270?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/catchback/clipping?via=mcp"
-    },
-    {
-      "ref": "daise/pop-up",
-      "title": "DAISE POP UP Clipping",
-      "brand": "Daise",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 9720,
-      "alpha": 95,
-      "tier": "alpha",
-      "platforms": [
         "instagram",
-        "tiktok"
+        "tiktok",
+        "youtube"
       ],
       "days": null,
-      "minViews": 1000,
+      "minViews": 3333,
       "footage": "after-join",
       "sources": [],
-      "account": "ReplayRoom",
-      "score": 95,
+      "account": "The Deal Room",
+      "score": 72,
       "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
+        "footage shown after joining"
       ],
       "reject": [
-        "needs you to film your own footage (UGC)",
-        "not film/TV (ReplayRoom is a film & TV page)"
+        "pays only from 3,333 views (ours get ~700-1,100)"
       ],
-      "tags": [
-        "@daisebeauty",
-        "#daise"
-      ],
+      "tags": [],
       "disclosure": [],
       "rules": [
-        "Tag @daisebeauty on TikTok and Instagram",
-        "Add #daise to the caption",
-        "Pick one traffic link per post, based on US or UK audience",
-        "US traffic goes to ulta.com/brand/daise",
-        "Write \"DAISE\" in the caption",
-        "No typos, spelling errors, or incorrect grammar",
-        "Tag UGC creators and modify their clip",
-        "Use the words \"daise\", \"pop up holiday pop up\" and \"trafford centre\"",
-        "At least 30% of the audience in US and UK",
-        "Warm up new pages: Warm up TikTok accounts before posting",
-        "No toys pages",
-        "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
-        "Brand footage only"
+        "Post in English",
+        "Use only the brand's footage",
+        "Post vertical 9:16 video",
+        "Add captions to every clip",
+        "Made for creators in founder and business clips",
+        "Vertical 9:16",
+        "Captions on",
+        "Brand footage only",
+        "English"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12544916?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/daise/pop-up?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12545278?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/dayone-performance-gmbh/alvaro-gellings-founder-journey?via=mcp"
     },
     {
       "ref": "sega/persona-4-revival-tga-orchestra",
       "title": "SEGA, Persona 4 Revival TGA Orchestra Clipping",
       "brand": "SEGA",
       "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 11071,
-      "alpha": 76,
-      "tier": "solid",
+      "rate": 2.5,
+      "budgetLeft": 11062,
+      "alpha": 78,
+      "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok",
@@ -1131,7 +1097,7 @@
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 81,
+      "score": 83,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
@@ -1169,63 +1135,334 @@
       "pageUrl": "https://clippingalpha.com/campaigns/sega/persona-4-revival-tga-orchestra?via=mcp"
     },
     {
-      "ref": "trollheim/gnomes",
-      "title": "TROLLHEIM: GNOMES Clipping",
-      "brand": "Trollheim",
+      "ref": "twinclips-ai/clone-yourself-with-ai",
+      "title": "TwinClips AI: Clone Yourself With AI",
+      "brand": "TwinClips AI",
       "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 1163,
-      "alpha": 78,
+      "rate": 1.5,
+      "budgetLeft": 1000,
+      "alpha": 61,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": 2,
+      "days": null,
       "minViews": 2000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "The Deal Room",
+      "score": 66,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,000 views"
+      ],
+      "reject": [
+        "caption must push a link in bio",
+        "pays only from 2,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Show twinclips.io/go/clip on screen in every clip",
+        "Use the provided end card and hooks",
+        "Use only the brand's footage",
+        "Post vertical 9:16 video",
+        "Put the campaign link in your bio",
+        "End with the call to action",
+        "Post on TikTok, Instagram and YouTube",
+        "Made for creators in AI, online business and marketing",
+        "Vertical 9:16",
+        "A call to action",
+        "Brand footage only"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545323?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/twinclips-ai/clone-yourself-with-ai?via=mcp"
+    },
+    {
+      "ref": "kiki-games-oyun-yaz-l-m-ve-pazarlama-anonim-sirketi/can-we-cook-blind-deaf-mute-challenge",
+      "title": "Can We Cook?, Blind, Deaf, Mute Challenge",
+      "brand": "Kiki Games Oyun Yazılım ve Pazarlama Anonim Şirketi",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 724,
+      "alpha": 76,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": null,
+      "minViews": 6667,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Gaming",
+      "score": 76,
+      "why": [
+        "footage shown after joining"
+      ],
+      "reject": [
+        "pays only from 6,667 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Any page size can join",
+        "Made for creators in gaming, entertainment and chaotic co-op games"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545030?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/kiki-games-oyun-yaz-l-m-ve-pazarlama-anonim-sirketi/can-we-cook-blind-deaf-mute-challenge?via=mcp"
+    },
+    {
+      "ref": "david-guetta/seth-hills-gimme-that-shit-hard",
+      "title": "David Guetta & Seth Hills, Gimme That Shit Hard",
+      "brand": "David Guetta",
+      "board": "Content Rewards",
+      "rate": 1,
+      "budgetLeft": 1050,
+      "alpha": 60,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "days": null,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 60,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "music promo: needs film, anime or game footage we have no rights to",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Test different text and lyric variations",
+        "Use only the brand's footage",
+        "Stay on the campaign topic",
+        "No outside footage",
+        "Use the sound the brief names",
+        "Pay stops at $200 a clip",
+        "Post on TikTok and Instagram",
+        "Made for creators in dance/EDM, festival and Y2K-aesthetic",
+        "The named sound",
+        "Off topic content",
+        "Brand footage only",
+        "TikTok",
+        "Instagram"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545268?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/david-guetta/seth-hills-gimme-that-shit-hard?via=mcp"
+    },
+    {
+      "ref": "boxabl/deranged-ai",
+      "title": "BOXABL “The Deranged AI”",
+      "brand": "Boxabl",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 13953,
+      "alpha": 94,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 20,
+      "minViews": 2500,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 99,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,500 views"
+      ],
+      "reject": [
+        "needs you to film your own footage (UGC)",
+        "pays only from 2,500 views (ours get ~700-1,100)",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [
+        "@boxabl"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @boxabl in the caption",
+        "Write the caption like a meme page",
+        "Write \"BOXABL\" in the caption",
+        "Keep clips 7 to 30 seconds",
+        "Never make it look like an ad",
+        "AI label on every post, per platform setting",
+        "Type BOXABL yourself, AI spells wrong",
+        "At least 40% of the audience in US, UK, CA and AU",
+        "Audience proof: Video demographics sent when asked",
+        "Any page size can join",
+        "Views count from US, UK, CA and AU",
+        "Post each video once per app, every new post a new edit",
+        "Your own footage"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12543929?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/boxabl/deranged-ai?via=mcp"
+    },
+    {
+      "ref": "london-movie/clipping",
+      "title": "London Movie Edits",
+      "brand": "London Movie",
+      "board": "Content Rewards",
+      "rate": 1,
+      "budgetLeft": 491,
+      "alpha": 73,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "days": 63,
+      "minViews": 1000,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
       "score": 73,
       "why": [
         "footage shown after joining",
-        "pays from 2,000 views"
+        "pays from 1,000 views"
       ],
       "reject": [
-        "budget forecast to run out within 3 days",
-        "pays only from 2,000 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
+        "requires #ad-style tag in captions",
+        "music promo: needs film, anime or game footage we have no rights to"
       ],
-      "tags": [],
+      "tags": [
+        "#ad"
+      ],
+      "disclosure": [
+        "Add #ad to every post"
+      ],
+      "rules": [
+        "No made-up facts, stats, or dates in captions",
+        "Add #ad to every post",
+        "Audience proof: Likes must be visible",
+        "Any page size can join",
+        "One account per clipper",
+        "Post in English",
+        "Same video may be posted at most 5 times",
+        "No posting the same video on multiple accounts",
+        "No nudity or sexual content",
+        "No violence",
+        "No hate or harassment",
+        "No bought views or bots",
+        "The named sound",
+        "TikTok",
+        "Instagram"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544780?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/london-movie/clipping?via=mcp"
+    },
+    {
+      "ref": "turok/originals",
+      "title": "$6,000 Turok Originals Clipping Campaign",
+      "brand": "Turok",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 4171,
+      "alpha": 76,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 12,
+      "minViews": 2500,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Gaming",
+      "score": 81,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,500 views"
+      ],
+      "reject": [
+        "pays only from 2,500 views (ours get ~700-1,100)"
+      ],
+      "tags": [
+        "#turok",
+        "#dinohunter"
+      ],
       "disclosure": [],
       "rules": [
-        "Caption in English, in your own words, like telling a friend about the clip",
-        "Add co-op hashtags only if the clip shows co-op",
-        "Keep clips 8 to 60 seconds",
-        "Use TikTok's Classic 2 font for all on-screen text",
-        "Instagram: screen record Reel analytics and upload to the Google Form",
-        "Submit post links in Content Rewards (TikTok, YouTube, Instagram)",
-        "At least 40% of the audience in US, CA, AU and UK",
-        "2,000 views before payout",
-        "New pages can join",
-        "Views count from US, CA, AU and UK",
+        "Add #turok and #dinohunter to the caption",
+        "Captions must be in English and written by the clipper, no AI",
+        "Do not clip HasanAbi, Asmongold, xqc, MoistCr1tikal, TheBurntPeanut, Caseoh_",
+        "Only clip reactions that show the Game Awards in a positive light",
+        "Post before 19 Dec",
         "Post in English",
-        "Keep posts public during review",
-        "AU",
-        "CA",
-        "DE",
-        "DK",
-        "FI",
-        "UK",
-        "IE",
-        "NL",
-        "NO",
-        "SE",
-        "US"
+        "Clip from the creator's channels",
+        "Stay on the campaign topic",
+        "No negative portrayal",
+        "Add captions to every clip",
+        "The creator's channels"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12544686?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/trollheim/gnomes?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12544982?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/turok/originals?via=mcp"
+    },
+    {
+      "ref": "daise/pop-up",
+      "title": "DAISE POP UP Clipping",
+      "brand": "Daise",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 9699,
+      "alpha": 94,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "days": null,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 94,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "needs you to film your own footage (UGC)",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [
+        "@daisebeauty",
+        "#daise"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @daisebeauty on TikTok and Instagram",
+        "Add #daise to the caption",
+        "Pick one traffic link per post, based on US or UK audience",
+        "US traffic goes to ulta.com/brand/daise",
+        "Write \"DAISE\" in the caption",
+        "No typos, spelling errors, or incorrect grammar",
+        "Tag UGC creators and modify their clip",
+        "Use the words \"daise\", \"pop up holiday pop up\" and \"trafford centre\"",
+        "At least 30% of the audience in US and UK",
+        "Warm up new pages: Warm up TikTok accounts before posting",
+        "No toys pages",
+        "No pages with gore, pornographic/OF (OnlyFans-style) content and violent content",
+        "Brand footage only"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544916?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/daise/pop-up?via=mcp"
     },
     {
       "ref": "mypip-dragons-den/clipping",
@@ -1281,198 +1518,24 @@
       "pageUrl": "https://clippingalpha.com/campaigns/mypip-dragons-den/clipping?via=mcp"
     },
     {
-      "ref": "cracktheegg/clipping",
-      "title": "#CrackTheEgg Clipping",
-      "brand": "#CrackTheEgg",
-      "board": "Clipster",
-      "rate": 1.5,
-      "budgetLeft": 1340,
-      "alpha": 74,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok"
-      ],
-      "days": 7,
-      "minViews": 1000,
-      "footage": "downloadable",
-      "sources": [
-        "https://drive.google.com/file/d/1ajhqC7oayuHA4OOSbpjhnMHZblinlZZf/view",
-        "https://drive.google.com/file/d/191b6fkZoG9IVBdvH7Vx2rSnJprVBGJVR/view",
-        "https://drive.google.com/file/d/1v1DKqW3GJGgNJ9-SkVv9XSZc0L81hu83/view",
-        "https://drive.google.com/file/d/1EUbaZAr8z02RNHr6oCnAwp7lPe6ksqvn/view",
-        "https://drive.google.com/file/d/1vhsf3JwQ6Jd5Bid31Afk6-FyCM44naF0/view",
-        "https://drive.google.com/file/d/1XAIk80f7zpH673xKIParkEno9uVOOifY/view",
-        "https://drive.google.com/file/d/1PEeDT4eECjPBMKrbuKpHeecDsfUdcOs6/view",
-        "https://drive.google.com/file/d/1kML_9F2sv5u-0REJoiPnzbQ1iXMNxRdT/view",
-        "https://drive.google.com/drive/folders/1AlRx_GqdoadGnfld4UcRzEgDX6XDrBOR"
-      ],
-      "account": "ReplayRoom",
-      "score": 94,
-      "why": [
-        "footage on drive",
-        "pays from 1,000 views"
-      ],
-      "reject": [
-        "requires #ad-style tag in captions",
-        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "@roobet",
-        "#CrackTheEgg",
-        "#ad",
-        "#sponsored"
-      ],
-      "disclosure": [
-        "Add #ad or #sponsored to every post"
-      ],
-      "rules": [
-        "Tag @roobet on Instagram",
-        "Add #CrackTheEgg on Instagram",
-        "Write your own caption about the video on Instagram",
-        "Keep content focused on the egg mystery on Instagram",
-        "Add #ad or #sponsored to every post",
-        "Keep clips over 8 seconds",
-        "Follow all age, geographic, platform and advertising restrictions",
-        "Never mention confidential info or website activation details",
-        "Do not post in restricted or prohibited markets",
-        "Accounts need 1,000 followers",
-        "Max 50 posts per account in total",
-        "Use only the brand's footage",
-        "Over 8 seconds",
-        "Captions on",
-        "@roobet in the caption",
-        "#ad or #sponsored on every post",
-        "Outside footage",
-        "Reposts of other clips",
-        "Brand footage only",
-        "Instagram",
-        "1,000 followers or more"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545269?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/cracktheegg/clipping?via=mcp"
-    },
-    {
-      "ref": "boxabl/deranged-ai",
-      "title": "BOXABL “The Deranged AI”",
-      "brand": "Boxabl",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 14628,
-      "alpha": 94,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 15,
-      "minViews": 2500,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 99,
-      "why": [
-        "footage shown after joining",
-        "pays from 2,500 views"
-      ],
-      "reject": [
-        "needs you to film your own footage (UGC)",
-        "pays only from 2,500 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "@boxabl"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @boxabl in the caption",
-        "Write the caption like a meme page",
-        "Write \"BOXABL\" in the caption",
-        "Keep clips 7 to 30 seconds",
-        "Never make it look like an ad",
-        "AI label on every post, per platform setting",
-        "Type BOXABL yourself, AI spells wrong",
-        "At least 40% of the audience in US, UK, CA and AU",
-        "Audience proof: Video demographics sent when asked",
-        "Any page size can join",
-        "Views count from US, UK, CA and AU",
-        "Post each video once per app, every new post a new edit",
-        "Your own footage"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12543929?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/boxabl/deranged-ai?via=mcp"
-    },
-    {
-      "ref": "sonic-4-trailer/clipping",
-      "title": "Sonic 4 Trailer Clipping",
-      "brand": "Sonic 4 Trailer",
-      "board": "Content Rewards",
-      "rate": 1,
-      "budgetLeft": 1451,
-      "alpha": 70,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok"
-      ],
-      "days": 22,
-      "minViews": 3000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 70,
-      "why": [
-        "footage shown after joining",
-        "pays from 3,000 views"
-      ],
-      "reject": [
-        "pays only from 3,000 views (ours get ~700-1,100)"
-      ],
-      "tags": [
-        "#sonic4",
-        "#newmovie",
-        "#trailer"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Add #sonic4, #newmovie and #trailer on TikTok and Instagram",
-        "Keep clips over 10 seconds",
-        "Never crop, stretch, zoom or reframe any video",
-        "Max clipper payout is 30% of budget",
-        "3,000 views before payout",
-        "Any page size can join",
-        "Post in English",
-        "Each clip posted once per platform",
-        "No story boost or paid boost",
-        "No collab posts",
-        "Use only the brand's footage",
-        "No nudity or sexual content",
-        "Brand footage only"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545275?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/sonic-4-trailer/clipping?via=mcp"
-    },
-    {
       "ref": "artist-influence/vice",
       "title": "My Only Vice (feat. The Weeknd) (from GTAVI)",
       "brand": "Artist Influence",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 1577,
+      "budgetLeft": 1327,
       "alpha": 74,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok"
       ],
-      "days": 7,
+      "days": 5,
       "minViews": 1000,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 74,
+      "score": 64,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
@@ -1506,64 +1569,12 @@
       "pageUrl": "https://clippingalpha.com/campaigns/artist-influence/vice?via=mcp"
     },
     {
-      "ref": "global-southing-podcast/clipping",
-      "title": "Mo Gawdat on AI & the Global South",
-      "brand": "Global Southing Podcast",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 1121,
-      "alpha": 94,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 12,
-      "minViews": 1500,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Off Mic",
-      "score": 109,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,500 views",
-        "long-form source: our clips are our own picks"
-      ],
-      "reject": [
-        "brand logo/banner must stay on screen"
-      ],
-      "tags": [
-        "@globalsouthing"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @globalsouthing in the caption",
-        "Tag @globalsouthing or put the full episode link in the caption",
-        "Clip from the creator's channels",
-        "Post vertical 9:16 video",
-        "Keep the brand logo on screen",
-        "Add captions to every clip",
-        "Post on TikTok, Instagram and YouTube",
-        "Vertical 9:16",
-        "Captions on",
-        "@globalsouthing in the caption",
-        "Brand logo on screen",
-        "The creator's channels",
-        "TikTok",
-        "Instagram",
-        "YouTube"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544910?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/global-southing-podcast/clipping?via=mcp"
-    },
-    {
       "ref": "kylie-minogue/confide-in-me-body",
       "title": "Kylie Minogue, Confide in Me, The Body Edits",
       "brand": "Kylie Minogue",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 453,
+      "budgetLeft": 416,
       "alpha": 67,
       "tier": "solid",
       "platforms": [
@@ -1601,177 +1612,12 @@
       "pageUrl": "https://clippingalpha.com/campaigns/kylie-minogue/confide-in-me-body?via=mcp"
     },
     {
-      "ref": "kiki-games-oyun-yaz-l-m-ve-pazarlama-anonim-sirketi/can-we-cook-blind-deaf-mute-challenge",
-      "title": "Can We Cook?, Blind, Deaf, Mute Challenge",
-      "brand": "Kiki Games Oyun Yazılım ve Pazarlama Anonim Şirketi",
-      "board": "Content Rewards",
+      "ref": "herald-championship/clipping",
+      "title": "The Herald Championship [CLIPPING]",
+      "brand": "Herald Championship",
+      "board": "Clipster",
       "rate": 1.5,
-      "budgetLeft": 725,
-      "alpha": 73,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 13,
-      "minViews": 6667,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Gaming",
-      "score": 73,
-      "why": [
-        "footage shown after joining"
-      ],
-      "reject": [
-        "pays only from 6,667 views (ours get ~700-1,100)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Any page size can join",
-        "Made for creators in gaming, entertainment and chaotic co-op games"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545030?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/kiki-games-oyun-yaz-l-m-ve-pazarlama-anonim-sirketi/can-we-cook-blind-deaf-mute-challenge?via=mcp"
-    },
-    {
-      "ref": "dayone-performance-gmbh/alvaro-gellings-founder-journey",
-      "title": "Alvaro Gellings, Founder Journey Clips",
-      "brand": "DayOne Performance GmbH",
-      "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 3000,
-      "alpha": 69,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
-      "minViews": 3333,
-      "footage": "after-join",
-      "sources": [],
-      "account": "The Deal Room",
-      "score": 69,
-      "why": [
-        "footage shown after joining"
-      ],
-      "reject": [
-        "pays only from 3,333 views (ours get ~700-1,100)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Post in English",
-        "Use only the brand's footage",
-        "Post vertical 9:16 video",
-        "Add captions to every clip",
-        "Made for creators in founder and business clips",
-        "Vertical 9:16",
-        "Captions on",
-        "Brand footage only",
-        "English"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545278?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/dayone-performance-gmbh/alvaro-gellings-founder-journey?via=mcp"
-    },
-    {
-      "ref": "freecash-com/freecash-christmas-road-trip-chaos",
-      "title": "Freecash Christmas Road Trip, Clip the Chaos",
-      "brand": "Freecash.com",
-      "board": "Content Rewards",
-      "rate": 3,
-      "budgetLeft": 8465,
-      "alpha": 93,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 15,
-      "minViews": 3000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 98,
-      "why": [
-        "footage shown after joining",
-        "pays from 3,000 views"
-      ],
-      "reject": [
-        "pays only from 3,000 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Audience in US",
-        "Views count from US",
-        "Use only the brand's footage",
-        "Add captions to every clip",
-        "Post on TikTok, Instagram and YouTube",
-        "The creator's channels"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544513?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/freecash-com/freecash-christmas-road-trip-chaos?via=mcp"
-    },
-    {
-      "ref": "inspoy/fashion",
-      "title": "Inspoy, Clip Viral Fashion Videos",
-      "brand": "Inspoy",
-      "board": "Content Rewards",
-      "rate": 1,
-      "budgetLeft": 3500,
-      "alpha": 68,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok"
-      ],
-      "days": null,
-      "minViews": 500,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 68,
-      "why": [
-        "footage shown after joining",
-        "pays from 500 views"
-      ],
-      "reject": [
-        "brand logo/banner must stay on screen",
-        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Write \"Download Inspoy\" in the caption",
-        "Write \"Inspoy\" in the caption",
-        "Show hook text from first frame, black text on white boxes",
-        "Build clip as before close-up, full body, switch, after reveal",
-        "Follow Cliptic on Instagram",
-        "Audience proof: screen recording of analytics sent by DM after minimum views",
-        "Posts must stay live for the entire campaign",
-        "Use only the brand's footage",
-        "No bought views or bots",
-        "No reposts of other clips",
-        "Post vertical 9:16 video",
-        "Keep the brand logo on screen"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545198?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/inspoy/fashion?via=mcp"
-    },
-    {
-      "ref": "vi-city/icy-him-special",
-      "title": "Vi City Campaign 002, Icy + Him Special",
-      "brand": "Vi City",
-      "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 194,
+      "budgetLeft": 2048,
       "alpha": 64,
       "tier": "solid",
       "platforms": [
@@ -1779,56 +1625,7 @@
         "tiktok",
         "youtube"
       ],
-      "days": 2,
-      "minViews": 2000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 59,
-      "why": [
-        "footage shown after joining",
-        "pays from 2,000 views"
-      ],
-      "reject": [
-        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)",
-        "music promo: needs film, anime or game footage we have no rights to",
-        "budget forecast to run out within 3 days",
-        "under $300 of budget left",
-        "pays only from 2,000 views (ours get ~700-1,100)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Hook viewers within the first 2 seconds",
-        "Only USA and Europe creators may participate",
-        "No reposts of other clips",
-        "Use the sound \"Vi City's latest 2 singles\"",
-        "Post on TikTok, Instagram and YouTube",
-        "Made for creators in anime and cartoon edits and short-form clip editing",
-        "The named sound",
-        "Reposts of other clips",
-        "TikTok",
-        "Instagram",
-        "YouTube"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/5568710?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/vi-city/icy-him-special?via=mcp"
-    },
-    {
-      "ref": "herald-championship/clipping",
-      "title": "The Herald Championship [CLIPPING]",
-      "brand": "Herald Championship",
-      "board": "Clipster",
-      "rate": 1.5,
-      "budgetLeft": 2002,
-      "alpha": 62,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
+      "days": 15,
       "minViews": 1000,
       "footage": "downloadable",
       "sources": [
@@ -1843,7 +1640,7 @@
         "https://f.io/5bM2MgpS"
       ],
       "account": "ReplayRoom",
-      "score": 87,
+      "score": 89,
       "why": [
         "footage on frameio",
         "pays from 1,000 views"
@@ -1876,90 +1673,45 @@
       "pageUrl": "https://clippingalpha.com/campaigns/herald-championship/clipping?via=mcp"
     },
     {
-      "ref": "coach-rac-llc/coach-rac-savannah-banana-baseball",
-      "title": "Coach RAC, Savannah Banana Baseball Edits",
-      "brand": "Coach RAC LLC",
+      "ref": "freecash-com/freecash-christmas-road-trip-chaos",
+      "title": "Freecash Christmas Road Trip, Clip the Chaos",
+      "brand": "Freecash.com",
       "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 2760,
-      "alpha": 92,
+      "rate": 3,
+      "budgetLeft": 8152,
+      "alpha": 94,
       "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": null,
-      "minViews": 3333,
+      "days": 13,
+      "minViews": 3000,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 92,
+      "score": 99,
       "why": [
-        "footage shown after joining"
+        "footage shown after joining",
+        "pays from 3,000 views"
       ],
       "reject": [
-        "pays only from 3,333 views (ours get ~700-1,100)",
+        "pays only from 3,000 views (ours get ~700-1,100)",
         "not film/TV (ReplayRoom is a film & TV page)"
       ],
       "tags": [],
       "disclosure": [],
       "rules": [
+        "Audience in US",
+        "Views count from US",
         "Use only the brand's footage",
-        "Made for creators in baseball hype edits and sports hype edits",
-        "Brand footage only"
+        "Add captions to every clip",
+        "Post on TikTok, Instagram and YouTube",
+        "The creator's channels"
       ],
-      "joinUrl": "https://clippingalpha.com/go/12545053?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/coach-rac-llc/coach-rac-savannah-banana-baseball?via=mcp"
-    },
-    {
-      "ref": "todd-v/clipping",
-      "title": "Todd V",
-      "brand": "Todd V",
-      "board": "Content Rewards",
-      "rate": 1.5,
-      "budgetLeft": 1486,
-      "alpha": 61,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 43,
-      "minViews": 1000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 66,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,000 views"
-      ],
-      "reject": [
-        "needs a dedicated page for this brand",
-        "needs the brand as profile picture"
-      ],
-      "tags": [
-        "@toddvdating"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @toddvdating on Instagram and TikTok",
-        "Select one approved caption per video from the approved doc",
-        "Put bit.ly/4y9gTf7 in your bio",
-        "Keep clips 30 to 59 seconds",
-        "Set backend age restrictions to 25+ across all platforms",
-        "Choose handle from approved Todd V handle list",
-        "Use official photo from approved profile picture folder",
-        "Audience must be 25+",
-        "At least 40% of the audience in US, UK, CA and AU",
-        "New pages can join",
-        "Views count from US, UK, CA and AU",
-        "Post from a dedicated page"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/11208035?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/todd-v/clipping?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/12544513?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/freecash-com/freecash-christmas-road-trip-chaos?via=mcp"
     },
     {
       "ref": "call-of-duty-mw4/clipping-2",
@@ -1967,19 +1719,19 @@
       "brand": "Call of Duty MW4",
       "board": "Content Rewards",
       "rate": 0.8,
-      "budgetLeft": 8096,
-      "alpha": 61,
+      "budgetLeft": 7830,
+      "alpha": 62,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok"
       ],
-      "days": 57,
+      "days": 40,
       "minViews": 2000,
       "footage": "after-join",
       "sources": [],
       "account": "Gaming",
-      "score": 71,
+      "score": 72,
       "why": [
         "footage shown after joining",
         "pays from 2,000 views",
@@ -2035,13 +1787,47 @@
       "pageUrl": "https://clippingalpha.com/campaigns/call-of-duty-mw4/clipping-2?via=mcp"
     },
     {
-      "ref": "nicoiscold/clipping",
-      "title": "NicoIsCold Clipping",
-      "brand": "NicoIsCold",
+      "ref": "winning-friends-podcast/clipping",
+      "title": "Winning Friends Podcast Clipping",
+      "brand": "Winning Friends Podcast",
       "board": "Content Rewards",
-      "rate": 1,
-      "budgetLeft": 1000,
-      "alpha": 61,
+      "rate": 2.5,
+      "budgetLeft": 775,
+      "alpha": 93,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 4,
+      "minViews": 2000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Off Mic",
+      "score": 98,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,000 views",
+        "long-form source: our clips are our own picks"
+      ],
+      "reject": [
+        "pays only from 2,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [],
+      "joinUrl": "https://clippingalpha.com/go/12544887?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/winning-friends-podcast/clipping?via=mcp"
+    },
+    {
+      "ref": "vi-city/icy-him-special",
+      "title": "Vi City Campaign 002, Icy + Him Special",
+      "brand": "Vi City",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 194,
+      "alpha": 65,
       "tier": "solid",
       "platforms": [
         "instagram",
@@ -2049,92 +1835,38 @@
         "youtube"
       ],
       "days": null,
-      "minViews": 10000,
+      "minViews": 2000,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 61,
+      "score": 70,
       "why": [
-        "footage shown after joining"
+        "footage shown after joining",
+        "pays from 2,000 views"
       ],
       "reject": [
-        "pays only from 10,000 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
+        "supplies ready-made edits to repost (TikTok marks them unoriginal and stops recommending them)",
+        "music promo: needs film, anime or game footage we have no rights to",
+        "under $300 of budget left",
+        "pays only from 2,000 views (ours get ~700-1,100)"
       ],
       "tags": [],
       "disclosure": [],
       "rules": [
-        "Keep clips 15 to 60 seconds",
-        "Any page size can join",
-        "A dedicated creator page is recommended",
-        "Use only the brand's footage",
-        "No bought views or bots",
-        "Add captions to every clip",
-        "Post on TikTok, Instagram, Facebook and YouTube",
-        "Made for creators in comedy clips and memes",
-        "The creator's channels",
-        "TikTok",
-        "Instagram",
-        "Facebook",
-        "YouTube"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545274?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/nicoiscold/clipping?via=mcp"
-    },
-    {
-      "ref": "dimaggio/dimaggiovoss",
-      "title": "DiMaggioVoss Clipping",
-      "brand": "DiMaggio",
-      "board": "Content Rewards",
-      "rate": 0.8,
-      "budgetLeft": 1057,
-      "alpha": 63,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 7,
-      "minViews": 1250,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 58,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,250 views"
-      ],
-      "reject": [
-        "needs a dedicated page for this brand",
-        "needs 50%+ US audience (a UK account rarely clears it)"
-      ],
-      "tags": [
-        "@dimaggiov",
-        "@dimaggiovoss",
-        "@dimaggiovoss1"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @dimaggiov on TikTok",
-        "Tag @dimaggiovoss on Instagram",
-        "Tag @dimaggiovoss1 on YouTube",
-        "Pick a caption from the provided captions doc that directs viewers to the bio",
-        "Put bit.ly/meofreetraining in your bio",
-        "Keep clips over 10 seconds",
-        "Post one story daily on one platform using provided story templates",
-        "On TikTok stories, cover the mention box with a clickable @dimaggiov mention",
-        "If posting equally on TikTok and Instagram, post the story on Instagram",
-        "At least 60% of the audience in US, UK, CA and AU",
-        "New pages can join",
-        "Post from a dedicated page",
-        "The creator's channels",
+        "Hook viewers within the first 2 seconds",
+        "Only USA and Europe creators may participate",
+        "No reposts of other clips",
+        "Use the sound \"Vi City's latest 2 singles\"",
+        "Post on TikTok, Instagram and YouTube",
+        "Made for creators in anime and cartoon edits and short-form clip editing",
+        "The named sound",
+        "Reposts of other clips",
         "TikTok",
         "Instagram",
         "YouTube"
       ],
-      "joinUrl": "https://clippingalpha.com/go/6950039?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/dimaggio/dimaggiovoss?via=mcp"
+      "joinUrl": "https://clippingalpha.com/go/5568710?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/vi-city/icy-him-special?via=mcp"
     },
     {
       "ref": "call-of-duty-mw4/clipping-french",
@@ -2142,14 +1874,14 @@
       "brand": "Call of Duty MW4",
       "board": "Content Rewards",
       "rate": 1,
-      "budgetLeft": 3528,
+      "budgetLeft": 3483,
       "alpha": 61,
       "tier": "solid",
       "platforms": [
         "instagram",
         "tiktok"
       ],
-      "days": 47,
+      "days": 55,
       "minViews": 3000,
       "footage": "after-join",
       "sources": [],
@@ -2210,6 +1942,253 @@
       "pageUrl": "https://clippingalpha.com/campaigns/call-of-duty-mw4/clipping-french?via=mcp"
     },
     {
+      "ref": "bill-pay/london-show",
+      "title": "Bill Pay London Show Clipping",
+      "brand": "Bill Pay",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 11868,
+      "alpha": 92,
+      "tier": "alpha",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 14,
+      "minViews": 2000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 97,
+      "why": [
+        "footage shown after joining",
+        "pays from 2,000 views"
+      ],
+      "reject": [
+        "pays only from 2,000 views (ours get ~700-1,100)",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [
+        "@tryramp",
+        "@ramp",
+        "#billpay",
+        "#london",
+        "#ramp"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @tryramp on Instagram and YouTube",
+        "Tag @ramp on TikTok",
+        "Add #billpay, #london and #ramp to the caption",
+        "Name who's on screen in the caption when it fits",
+        "No promo or sponsored-looking language",
+        "Keep clips over 8 seconds",
+        "On-screen text must make sense with the clip",
+        "2,000 views before payout",
+        "Any page size can join",
+        "Post in English",
+        "Each clip posted once per platform",
+        "Likes and comments must stay on",
+        "Outside footage",
+        "Brand footage only"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12545088?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/bill-pay/london-show?via=mcp"
+    },
+    {
+      "ref": "todd-v/clipping",
+      "title": "Todd V",
+      "brand": "Todd V",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 1415,
+      "alpha": 65,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 32,
+      "minViews": 1000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 70,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,000 views"
+      ],
+      "reject": [
+        "needs a dedicated page for this brand",
+        "needs the brand as profile picture"
+      ],
+      "tags": [
+        "@toddvdating"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @toddvdating on Instagram and TikTok",
+        "Select one approved caption per video from the approved doc",
+        "Put bit.ly/4y9gTf7 in your bio",
+        "Keep clips 30 to 59 seconds",
+        "Set backend age restrictions to 25+ across all platforms",
+        "Choose handle from approved Todd V handle list",
+        "Use official photo from approved profile picture folder",
+        "Audience must be 25+",
+        "At least 40% of the audience in US, UK, CA and AU",
+        "New pages can join",
+        "Views count from US, UK, CA and AU",
+        "Post from a dedicated page"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/11208035?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/todd-v/clipping?via=mcp"
+    },
+    {
+      "ref": "ourdream/ai-companion",
+      "title": "ourdream: AI companion clips",
+      "brand": "ourdream",
+      "board": "Content Rewards",
+      "rate": 1.5,
+      "budgetLeft": 2065,
+      "alpha": 64,
+      "tier": "solid",
+      "platforms": [
+        "instagram"
+      ],
+      "days": 4,
+      "minViews": 10000,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Gaming",
+      "score": 49,
+      "why": [
+        "footage shown after joining"
+      ],
+      "reject": [
+        "only instagram platforms",
+        "pays only from 10,000 views (ours get ~700-1,100)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Join the Discord to get clips, updates and your affiliate link",
+        "Earn $40 per paid subscriber you refer as an affiliate",
+        "Audience must be male, 18+",
+        "Any page size can join",
+        "Post in English",
+        "Use only the brand's footage",
+        "Post on Instagram and Facebook",
+        "Made for creators in memes, anime and gaming",
+        "Brand footage only",
+        "Instagram",
+        "Facebook"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544219?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/ourdream/ai-companion?via=mcp"
+    },
+    {
+      "ref": "joey/streetbike-tommy-jet-ski-backflip",
+      "title": "Joey x Streetbike Tommy Jet Ski Backflip",
+      "brand": "Joey",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 1842,
+      "alpha": 92,
+      "tier": "alpha",
+      "platforms": [
+        "instagram"
+      ],
+      "days": 5,
+      "minViews": 500,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 82,
+      "why": [
+        "footage shown after joining",
+        "pays from 500 views"
+      ],
+      "reject": [
+        "brand logo/banner must stay on screen",
+        "only instagram platforms",
+        "not film/TV (ReplayRoom is a film & TV page)"
+      ],
+      "tags": [],
+      "disclosure": [],
+      "rules": [
+        "Tag both Joey and Streetbike Tommy",
+        "Use only the brand's footage",
+        "Get approval before you post",
+        "No bought views or bots",
+        "Keep the brand logo on screen",
+        "Add captions to every clip",
+        "Post on Instagram",
+        "Made for creators in comedy, action sports and personality-driven content",
+        "Brand logo on screen",
+        "Bought views or bots",
+        "Brand footage only"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544003?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/joey/streetbike-tommy-jet-ski-backflip?via=mcp"
+    },
+    {
+      "ref": "dimaggio/dimaggiovoss",
+      "title": "DiMaggioVoss Clipping",
+      "brand": "DiMaggio",
+      "board": "Content Rewards",
+      "rate": 0.8,
+      "budgetLeft": 935,
+      "alpha": 66,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 5,
+      "minViews": 1250,
+      "footage": "after-join",
+      "sources": [],
+      "account": "ReplayRoom",
+      "score": 61,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,250 views"
+      ],
+      "reject": [
+        "needs a dedicated page for this brand",
+        "needs 50%+ US audience (a UK account rarely clears it)"
+      ],
+      "tags": [
+        "@dimaggiov",
+        "@dimaggiovoss",
+        "@dimaggiovoss1"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @dimaggiov on TikTok",
+        "Tag @dimaggiovoss on Instagram",
+        "Tag @dimaggiovoss1 on YouTube",
+        "Pick a caption from the provided captions doc that directs viewers to the bio",
+        "Put bit.ly/meofreetraining in your bio",
+        "Keep clips over 10 seconds",
+        "Post one story daily on one platform using provided story templates",
+        "On TikTok stories, cover the mention box with a clickable @dimaggiov mention",
+        "If posting equally on TikTok and Instagram, post the story on Instagram",
+        "At least 60% of the audience in US, UK, CA and AU",
+        "New pages can join",
+        "Post from a dedicated page",
+        "The creator's channels",
+        "TikTok",
+        "Instagram",
+        "YouTube"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/6950039?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/dimaggio/dimaggiovoss?via=mcp"
+    },
+    {
       "ref": "millie-moon/luxury-diaper-cake",
       "title": "Millie Moon, Luxury Diaper Cake Clipping",
       "brand": "Millie Moon",
@@ -2267,8 +2246,8 @@
       "brand": "Instinct AI",
       "board": "Content Rewards",
       "rate": 2,
-      "budgetLeft": 29462,
-      "alpha": 89,
+      "budgetLeft": 29358,
+      "alpha": 88,
       "tier": "alpha",
       "platforms": [
         "instagram",
@@ -2280,7 +2259,7 @@
       "footage": "after-join",
       "sources": [],
       "account": "Off Mic",
-      "score": 94,
+      "score": 93,
       "why": [
         "footage shown after joining",
         "pays from 1,000 views"
@@ -2315,131 +2294,25 @@
       "pageUrl": "https://clippingalpha.com/campaigns/instinct-ai/noah-shinn-interview?via=mcp"
     },
     {
-      "ref": "bill-pay/london-show",
-      "title": "Bill Pay London Show Clipping",
-      "brand": "Bill Pay",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 13798,
-      "alpha": 87,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
-      "minViews": 2000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 92,
-      "why": [
-        "footage shown after joining",
-        "pays from 2,000 views"
-      ],
-      "reject": [
-        "pays only from 2,000 views (ours get ~700-1,100)",
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "@tryramp",
-        "@ramp",
-        "#billpay",
-        "#london",
-        "#ramp"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Tag @tryramp on Instagram and YouTube",
-        "Tag @ramp on TikTok",
-        "Add #billpay, #london and #ramp to the caption",
-        "Name who's on screen in the caption when it fits",
-        "No promo or sponsored-looking language",
-        "Keep clips over 8 seconds",
-        "On-screen text must make sense with the clip",
-        "2,000 views before payout",
-        "Any page size can join",
-        "Post in English",
-        "Each clip posted once per platform",
-        "Likes and comments must stay on",
-        "Outside footage",
-        "Brand footage only"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12545088?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/bill-pay/london-show?via=mcp"
-    },
-    {
-      "ref": "mumford-and-sons/chris-stapleton-live-performance",
-      "title": "Mumford & Sons / Chris Stapleton Live Performance",
-      "brand": "Mumford & Sons",
-      "board": "Content Rewards",
-      "rate": 2,
-      "budgetLeft": 5716,
-      "alpha": 87,
-      "tier": "alpha",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 68,
-      "minViews": 1500,
-      "footage": "after-join",
-      "sources": [],
-      "account": "ReplayRoom",
-      "score": 92,
-      "why": [
-        "footage shown after joining",
-        "pays from 1,500 views"
-      ],
-      "reject": [
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [
-        "#mumfordandsons",
-        "#chrisstapleton",
-        "#cmas"
-      ],
-      "disclosure": [],
-      "rules": [
-        "Add #mumfordandsons, #chrisstapleton and #cmas to the caption",
-        "All 4 hashtags must be in the caption",
-        "Clip must convey the crossover sounds even better live",
-        "Keep clips over 8 seconds",
-        "Open the clip on the strongest musical moment",
-        "On-screen text: lowercase, short, one idea per line",
-        "Clipper payout capped at 30% of budget",
-        "1,500 views before payout",
-        "No pages with NSFW, sexual, aggressive, weird, mean or rude content",
-        "Post in English",
-        "Post each clip once per platform",
-        "Keep likes and comments ON",
-        "Brand footage only"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544052?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/mumford-and-sons/chris-stapleton-live-performance?via=mcp"
-    },
-    {
       "ref": "revana-ai-vid-generation/clipping",
       "title": "Revana AI Vid Generation Clipping",
       "brand": "Revana AI Vid Generation",
       "board": "Content Rewards",
       "rate": 3,
-      "budgetLeft": 2772,
-      "alpha": 83,
+      "budgetLeft": 2771,
+      "alpha": 84,
       "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok",
         "youtube"
       ],
-      "days": 37,
+      "days": 38,
       "minViews": 1500,
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 88,
+      "score": 89,
       "why": [
         "footage shown after joining",
         "pays from 1,500 views"
@@ -2453,10 +2326,9 @@
       "tags": [],
       "disclosure": [],
       "rules": [
-        "No account tag required",
-        "Platform-specific Revana link in profile website field",
         "Keep clips over 10 seconds",
-        "Join the Copy Clips Whop group before payout submission",
+        "Join Copy Clips on Whop before submitting for payout",
+        "Submit each post on Whop",
         "Use the words \"Revana\" and \"link in bio\"",
         "At least 50% of the audience in US, CA, UK, AU and NZ",
         "Audience proof: Keep likes visible and analytics ready",
@@ -2464,7 +2336,8 @@
         "Views count from US, CA, UK, AU and NZ",
         "Post in English",
         "Keep likes visible and analytics ready",
-        "Keep each post public at least 30 days",
+        "Keep the bio link in place throughout the campaign",
+        "No bought views or bots",
         "Your own footage"
       ],
       "joinUrl": "https://clippingalpha.com/go/12545132?via=mcp",
@@ -2476,7 +2349,7 @@
       "brand": "Michael Sartain",
       "board": "Content Rewards",
       "rate": 2,
-      "budgetLeft": 2846,
+      "budgetLeft": 2425,
       "alpha": 82,
       "tier": "alpha",
       "platforms": [
@@ -2484,7 +2357,7 @@
         "tiktok",
         "youtube"
       ],
-      "days": 7,
+      "days": 6,
       "minViews": 10000,
       "footage": "youtube",
       "sources": [],
@@ -2519,111 +2392,14 @@
       "pageUrl": "https://clippingalpha.com/campaigns/michael-sartain/clipping?via=mcp"
     },
     {
-      "ref": "winning-friends-podcast/clipping",
-      "title": "Winning Friends Podcast Clipping",
-      "brand": "Winning Friends Podcast",
-      "board": "Content Rewards",
-      "rate": 2.5,
-      "budgetLeft": 956,
-      "alpha": 79,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": null,
-      "minViews": 2000,
-      "footage": "after-join",
-      "sources": [],
-      "account": "Off Mic",
-      "score": 94,
-      "why": [
-        "footage shown after joining",
-        "pays from 2,000 views",
-        "long-form source: our clips are our own picks"
-      ],
-      "reject": [
-        "pays only from 2,000 views (ours get ~700-1,100)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [],
-      "joinUrl": "https://clippingalpha.com/go/12544887?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/winning-friends-podcast/clipping?via=mcp"
-    },
-    {
-      "ref": "leon-thomas/live-in-la",
-      "title": "Leon Thomas, Live in LA [CLIPPING]",
-      "brand": "Leon Thomas",
-      "board": "Clipster",
-      "rate": 3,
-      "budgetLeft": 381,
-      "alpha": 79,
-      "tier": "solid",
-      "platforms": [
-        "instagram",
-        "tiktok",
-        "youtube"
-      ],
-      "days": 68,
-      "minViews": 1500,
-      "footage": "downloadable",
-      "sources": [
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/29dc23a7-23fb-4398-bcdc-a8f6e1865969",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/3b7ba464-519e-494a-b61b-0700857821c8",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/efd5eef1-167f-4dd8-9100-a92f2d7987a3",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/f38fde9a-6b1c-494f-98ea-42a81d0951e3",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/d2dcf5d0-d90a-4fbd-b50d-503628ef74db",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/452f44b9-4b02-4265-9eb8-d11cb835c80d",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/f6e9ec6f-2d16-498a-a57e-ebae2f434968",
-        "https://next.frame.io/share/4c364c79-65e8-492f-8771-f34d7a74d6d6/view/1573e1fa-2b8f-4396-9278-d5ba61fcc778",
-        "https://f.io/QAcZfvOV"
-      ],
-      "account": "ReplayRoom",
-      "score": 104,
-      "why": [
-        "footage on frameio",
-        "pays from 1,500 views"
-      ],
-      "reject": [
-        "not film/TV (ReplayRoom is a film & TV page)"
-      ],
-      "tags": [],
-      "disclosure": [],
-      "rules": [
-        "Keep clips 10 to 60 seconds",
-        "Max earnings per creator is 1155",
-        "Post in English",
-        "Maximum 50 posts per account",
-        "Use only the brand's footage",
-        "No negative portrayal",
-        "Stay on the campaign topic",
-        "Add captions to every clip",
-        "Post on TikTok, Instagram and YouTube",
-        "Pay is 3000 dollars per 1 million views",
-        "Posts missing on screen text or not matching brief are declined",
-        "10 to 60 seconds",
-        "Negative portrayal",
-        "Outside footage",
-        "Brand footage only",
-        "TikTok",
-        "Instagram",
-        "YouTube",
-        "English"
-      ],
-      "joinUrl": "https://clippingalpha.com/go/12544985?via=mcp",
-      "pageUrl": "https://clippingalpha.com/campaigns/leon-thomas/live-in-la?via=mcp"
-    },
-    {
       "ref": "critical-mass-productions-inc/comedian-modi-rosenfeld-stand-up",
       "title": "Clip Comedian Modi Rosenfeld's Stand-Up",
       "brand": "Critical Mass Productions Inc",
       "board": "Content Rewards",
       "rate": 1.5,
-      "budgetLeft": 906,
-      "alpha": 79,
-      "tier": "solid",
+      "budgetLeft": 905,
+      "alpha": 81,
+      "tier": "alpha",
       "platforms": [
         "instagram",
         "tiktok",
@@ -2634,7 +2410,7 @@
       "footage": "after-join",
       "sources": [],
       "account": "ReplayRoom",
-      "score": 79,
+      "score": 81,
       "why": [
         "footage shown after joining"
       ],
@@ -2660,6 +2436,58 @@
       ],
       "joinUrl": "https://clippingalpha.com/go/12545179?via=mcp",
       "pageUrl": "https://clippingalpha.com/campaigns/critical-mass-productions-inc/comedian-modi-rosenfeld-stand-up?via=mcp"
+    },
+    {
+      "ref": "global-southing-podcast/clipping",
+      "title": "Mo Gawdat on AI & the Global South",
+      "brand": "Global Southing Podcast",
+      "board": "Content Rewards",
+      "rate": 2,
+      "budgetLeft": 1044,
+      "alpha": 79,
+      "tier": "solid",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "days": 10,
+      "minViews": 1500,
+      "footage": "after-join",
+      "sources": [],
+      "account": "Off Mic",
+      "score": 94,
+      "why": [
+        "footage shown after joining",
+        "pays from 1,500 views",
+        "long-form source: our clips are our own picks"
+      ],
+      "reject": [
+        "brand logo/banner must stay on screen"
+      ],
+      "tags": [
+        "@globalsouthing"
+      ],
+      "disclosure": [],
+      "rules": [
+        "Tag @globalsouthing in the caption",
+        "Tag @globalsouthing or put the full episode link in the caption",
+        "Clip from the creator's channels",
+        "Post vertical 9:16 video",
+        "Keep the brand logo on screen",
+        "Add captions to every clip",
+        "Post on TikTok, Instagram and YouTube",
+        "Vertical 9:16",
+        "Captions on",
+        "@globalsouthing in the caption",
+        "Brand logo on screen",
+        "The creator's channels",
+        "TikTok",
+        "Instagram",
+        "YouTube"
+      ],
+      "joinUrl": "https://clippingalpha.com/go/12544910?via=mcp",
+      "pageUrl": "https://clippingalpha.com/campaigns/global-southing-podcast/clipping?via=mcp"
     }
   ]
 }
