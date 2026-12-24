@@ -3,20 +3,20 @@
   "type": "creator",
   "enabled": false,
   "account": "Gaming",
-  "_scout": "Proposed by the scout on 2026-12-23. Alpha 71, $1.5/1K, $2527 left, ~25 days. Join first: https://clippingalpha.com/go/8258271?via=mcp",
+  "_scout": "Proposed by the scout on 2026-12-24. Alpha 74, $1.5/1K, $2454 left, ~23 days. Join first: https://clippingalpha.com/go/8258271?via=mcp",
   "_rules": [
     "Add #pokemon, #pokemoncards and #pokemontcg to the caption",
-    "Account bio must use the given WhatPrice detective lines",
-    "Binder clips must use POV titles like the given examples",
+    "Use only POV-style titles similar to the given examples",
+    "Set the account bio to the given Pokémon detective bio lines",
     "Put dub.sh/whatprice in your bio",
     "Keep clips over 10 seconds",
-    "Download the WhatPrice app before making clips",
-    "Redeem code WHATCLIPPERZ on Android, or the iOS offer code",
+    "Set account age restriction to 25+ or highest setting",
+    "Earn $2 immediately for 5 clips using Method 2",
+    "Keep the green Picture-in-Picture visible in clips",
     "Audience must be 25+",
-    "Audience in US, UK, CA and AU",
+    "At least 30% of the audience in US, UK, CA and AU",
     "New pages can join",
-    "No mixed-content pages",
-    "Views count from US, UK, CA and AU"
+    "Warm up new pages: Follow 1-2 pages a day and comment 1-2 pages daily"
   ],
   "sources": [],
   "platforms": [
@@ -39,6 +39,6 @@
     "#pokemontcg"
   ],
   "mentions": [],
-  "endsOn": "2027-01-17",
+  "endsOn": "2027-01-16",
   "postingNotes": "Payout from 533 views"
 }
