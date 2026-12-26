@@ -1,0 +1,34 @@
+{
+  "name": "Drew Deals (Content Rewards)",
+  "type": "creator",
+  "enabled": false,
+  "account": "Gaming",
+  "_scout": "Proposed by the scout on 2026-12-26. Alpha 63, $1/1K, $714 left, ~7 days. Join first: https://clippingalpha.com/go/12545304?via=mcp",
+  "_rules": [
+    "Clip from the creator's channels",
+    "Post vertical 9:16 video",
+    "Add captions to every clip",
+    "Vertical 9:16",
+    "Captions on",
+    "The creator's channels"
+  ],
+  "sources": [],
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "perDay": 2,
+  "minSeconds": 20,
+  "maxSeconds": 45,
+  "layout": "blurfill",
+  "zoom": 1.3,
+  "credit": "",
+  "quoteHooks": false,
+  "hooks": [],
+  "captionLines": [],
+  "hashtags": [],
+  "mentions": [],
+  "endsOn": "2027-01-02",
+  "postingNotes": "Payout from 1000 views"
+}
